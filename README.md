@@ -12,8 +12,8 @@ Electrical engineering graduate (B.S. EE, Texas State University, Dec 2026) with
 
 ## Skills
 
-**Languages:** C, C++, Python, MATLAB, SystemVerilog
-**Embedded:** ESP32, Arduino, Zynq, I2C, SPI, UART, ESP-NOW
-**Tools:** PyTorch, OpenCV, Vivado, LTspice, TopSpice, OpenPLC
+- **Languages:** C, C++, Python, MATLAB, SystemVerilog
+- **Embedded:** ESP32, Arduino, Zynq, I2C, SPI, UART, ESP-NOW
+- **Tools:** PyTorch, OpenCV, Vivado, LTspice, TopSpice, OpenPLC
 
 [LinkedIn](https://www.linkedin.com/in/stephen-peterson-ee)
